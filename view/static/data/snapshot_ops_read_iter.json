@@ -45,7 +45,7 @@
     "ops_symbol": "cxx . . $ ext4_file_operations.",
     "impl_symbol": "cxx . . $ ext4_file_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/ext4/file.c",
-    "line": 1059,
+    "line": 1061,
     "field_name": "ext4_file_read_iter",
     "confidence": 1.0
   },
@@ -65,7 +65,7 @@
     "ops_symbol": "cxx . . $ kernfs_file_fops.",
     "impl_symbol": "cxx . . $ kernfs_fop_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/kernfs/file.c",
-    "line": 1029,
+    "line": 1035,
     "field_name": "kernfs_fop_read_iter",
     "confidence": 1.0
   },
