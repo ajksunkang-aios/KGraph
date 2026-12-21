@@ -5,7 +5,7 @@
     "ops_symbol": "cxx . . $ def_blk_fops.",
     "impl_symbol": "cxx . . $ blkdev_read_iter(c5f3e27501c4297d).",
     "file_path": "block/fops.c",
-    "line": 1023,
+    "line": 1027,
     "field_name": "blkdev_read_iter",
     "confidence": 1.0
   },
@@ -45,7 +45,7 @@
     "ops_symbol": "cxx . . $ ext4_file_operations.",
     "impl_symbol": "cxx . . $ ext4_file_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/ext4/file.c",
-    "line": 1061,
+    "line": 1094,
     "field_name": "ext4_file_read_iter",
     "confidence": 1.0
   },
@@ -65,7 +65,7 @@
     "ops_symbol": "cxx . . $ kernfs_file_fops.",
     "impl_symbol": "cxx . . $ kernfs_fop_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/kernfs/file.c",
-    "line": 1036,
+    "line": 1091,
     "field_name": "kernfs_fop_read_iter",
     "confidence": 1.0
   },
@@ -75,17 +75,17 @@
     "ops_symbol": "cxx . . $ nullfs_file_operations.",
     "impl_symbol": "cxx . . $ nullfs_file_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/nullfs.c",
-    "line": 91,
+    "line": 92,
     "field_name": "nullfs_file_read_iter",
     "confidence": 1.0
   },
   {
-    "ops_name": "proc_iter_file_ops",
+    "ops_name": "proc_reg_file_ops",
     "impl_name": "proc_reg_read_iter",
-    "ops_symbol": "cxx . . $ proc_iter_file_ops.",
+    "ops_symbol": "cxx . . $ proc_reg_file_ops.",
     "impl_symbol": "cxx . . $ proc_reg_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/proc/inode.c",
-    "line": 567,
+    "line": 911,
     "field_name": "proc_reg_read_iter",
     "confidence": 1.0
   },
@@ -107,6 +107,16 @@
     "file_path": "fs/timerfd.c",
     "line": 417,
     "field_name": "timerfd_read_iter",
+    "confidence": 1.0
+  },
+  {
+    "ops_name": "kallsyms_fops",
+    "impl_name": "seq_read_iter",
+    "ops_symbol": "cxx . . $ kallsyms_fops.",
+    "impl_symbol": "cxx . . $ seq_read_iter(c5f3e27501c4297d).",
+    "file_path": "kernel/kallsyms.c",
+    "line": 1279,
+    "field_name": "seq_read_iter",
     "confidence": 1.0
   },
   {
@@ -155,7 +165,7 @@
     "ops_symbol": "cxx . . $ shmem_file_operations.",
     "impl_symbol": "cxx . . $ shmem_file_read_iter(c5f3e27501c4297d).",
     "file_path": "mm/shmem.c",
-    "line": 5477,
+    "line": 5478,
     "field_name": "shmem_file_read_iter",
     "confidence": 1.0
   },
