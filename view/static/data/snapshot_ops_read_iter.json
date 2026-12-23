@@ -5,7 +5,7 @@
     "ops_symbol": "cxx . . $ def_blk_fops.",
     "impl_symbol": "cxx . . $ blkdev_read_iter(c5f3e27501c4297d).",
     "file_path": "block/fops.c",
-    "line": 1027,
+    "line": 1028,
     "field_name": "blkdev_read_iter",
     "confidence": 1.0
   },
@@ -55,7 +55,7 @@
     "ops_symbol": "cxx . . $ hugetlbfs_file_operations.",
     "impl_symbol": "cxx . . $ hugetlbfs_read_iter(c5f3e27501c4297d).",
     "file_path": "fs/hugetlbfs/inode.c",
-    "line": 1227,
+    "line": 1243,
     "field_name": "hugetlbfs_read_iter",
     "confidence": 1.0
   },
@@ -115,7 +115,7 @@
     "ops_symbol": "cxx . . $ kallsyms_fops.",
     "impl_symbol": "cxx . . $ seq_read_iter(c5f3e27501c4297d).",
     "file_path": "kernel/kallsyms.c",
-    "line": 1279,
+    "line": 1376,
     "field_name": "seq_read_iter",
     "confidence": 1.0
   },
@@ -165,7 +165,7 @@
     "ops_symbol": "cxx . . $ shmem_file_operations.",
     "impl_symbol": "cxx . . $ shmem_file_read_iter(c5f3e27501c4297d).",
     "file_path": "mm/shmem.c",
-    "line": 5478,
+    "line": 5631,
     "field_name": "shmem_file_read_iter",
     "confidence": 1.0
   },
